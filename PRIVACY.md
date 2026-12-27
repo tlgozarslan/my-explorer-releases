@@ -1,6 +1,6 @@
 # Dosya erişimi ve gizlilik
 
-Bu açıklama Windows x64 için **My Explorer 1.9.68 ve 1.9.69** sürümlerini kapsar.
+Bu açıklama Windows x64 için **My Explorer 1.9.68, 1.9.69 ve 1.9.70** sürümlerini kapsar.
 
 - **Dosyalar:** My Explorer bir dosya yöneticisidir. Klasör listelerini, dosya adlarını ve özellikleri göstermek için dosya sistemini okur; önizleme istediğinde dosya içeriğine de erişebilir. Kopyalama, taşıma, yeniden adlandırma ve silme işlemleri Windows hesabının izinleriyle yapılır.
 - **Bulut klasörleri:** OneDrive gibi eşitlenen bir klasörde değişiklik yaptığında o hizmetin Windows istemcisi değişikliği buluta yansıtabilir. Bu, geliştiriciye hata raporu göndermekle aynı şey değildir.
